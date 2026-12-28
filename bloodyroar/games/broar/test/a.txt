@@ -1,0 +1,3 @@
+0 shots 60 40
+1500 START 5
+2400 end

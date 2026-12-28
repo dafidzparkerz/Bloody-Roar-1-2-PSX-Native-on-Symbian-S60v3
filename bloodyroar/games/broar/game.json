@@ -1,0 +1,20 @@
+{
+ "title": "Bloody Roar",
+ "id": "SCUS-94199",
+ "exe": "SCUS_941.99",
+ "disc": "cd",
+ "textstart": "801291dc",
+ "textend": "801a38a4",
+ "exelba": 23,
+ "hwbase": "4000",
+ "more": [
+  "any/cdx.c"
+ ],
+ "keep": [
+  "801743f8"
+ ],
+ "entries": [
+  "80129734",
+  "8012d8a0"
+ ]
+}

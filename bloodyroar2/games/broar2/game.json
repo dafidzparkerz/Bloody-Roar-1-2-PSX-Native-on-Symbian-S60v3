@@ -1,0 +1,13 @@
+{
+ "title": "Bloody Roar II",
+ "id": "SCUS-94424",
+ "exe": "SCUS_944.24",
+ "disc": "cd",
+ "textstart": "8012616c",
+ "textend": "801b1028",
+ "exelba": 215942,
+ "hwbase": "4000",
+ "more": [
+  "any/cdx.c"
+ ]
+}
